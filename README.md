@@ -1,4 +1,4 @@
-# GraphQL Server (Lab 04-05 & Lab 07 - OAuth2 GitHub)
+# GraphQL API dengan Login GitHub OAuth2
 
 Proyek ini adalah implementasi GraphQL Server berbasis **Node.js**, **Apollo Server v5**, dan **Express** yang terhubung ke PostgreSQL (Neon). Mutation `createProduct` dilindungi menggunakan token JWT yang diperoleh melalui alur **GitHub OAuth2**.
 
